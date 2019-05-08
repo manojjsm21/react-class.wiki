@@ -12,3 +12,5 @@ deep copy and shallow copy
 
 -----------
 diff passing fun and obj in setState
+
+https://www.smashingmagazine.com/2018/04/sharing-code-between-projects/
